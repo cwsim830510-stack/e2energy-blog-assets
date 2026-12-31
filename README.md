@@ -48,6 +48,13 @@
 <a target="_blank" href="https://o-solen.com/"><img src="https://cdn.jsdelivr.net/gh/cwsim830510-stack/e2energy-blog-assets@main/widget-osolen.png" width="170" style="border:0;border-radius:10px;" alt="오쏠렌 플랫폼"/></a>
 ```
 
+## 오쏠렌 HTML 페이지
+
+오쏠렌(OSOLEN)용으로 새로 만든 HTML 2종은 [`osolen-html/`](./osolen-html/README.md) 폴더에 있습니다.
+
+- `osolen-html/osolen-subblog-draft-20261229.html` — 오쏠렌 태양광 분양·정책 연구소 네이버 서브 블로그 개설 시안 (2026-12-29)
+- `osolen-html/osolen-solar-landing.html` — 오쏠렌 태양광 연금 수익계산기 · 무료 상담 신청 랜딩 페이지 (2026-12-26)
+
 ## 참고 URL 형식
 
 - jsDelivr CDN(권장, 무료·HTTPS·캐시): `https://cdn.jsdelivr.net/gh/cwsim830510-stack/e2energy-blog-assets@main/<파일명>`
